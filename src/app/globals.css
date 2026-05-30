@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── CSS Custom Properties ─────────────────────────────────────────────── */
+:root {
+  /* Navy palette */
+  --color-navy-50: #f0f4fa;
+  --color-navy-100: #d9e2f1;
+  --color-navy-200: #c1d0e6;
+  --color-navy-300: #a0b6d4;
+  --color-navy-400: #7a96c0;
+  --color-navy-500: #3d5a8a;
+  --color-navy-700: #1e3a6f;
+  --color-navy-900: #0f1f3d;
+
+  /* Neutral */
+  --color-gray-50: #f8f9fb;
+  --color-gray-100: #eef0f4;
+  --color-gray-300: #cdd2dc;
+  --color-gray-500: #6b7280;
+  --color-gray-700: #374151;
+  --color-gray-900: #111827;
+
+  /* Accent */
+  --color-amber-100: #fbf1da;
+  --color-amber-500: #e8a930;
+
+  /* Semantic */
+  --color-success: #16a34a;
+  --color-error: #dc2626;
+  --color-info: #0ea5e9;
+}
+
+/* ─── Base Styles ────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-gray-700 font-sans antialiased;
+  }
+
+  /* Heading defaults */
+  h1 {
+    @apply text-h1 text-navy-900 font-bold;
+  }
+  h2 {
+    @apply text-h2 text-navy-900 font-semibold;
+  }
+  h3 {
+    @apply text-h3 text-navy-900 font-semibold;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ─── Component Utilities ────────────────────────────────────────────────── */
+@layer components {
+  /* Standard section container */
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 md:px-6 lg:px-8;
+  }
+
+  /* Standard section padding */
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+
+  /* Card base — consistent across all sections */
+  .card-base {
+    @apply bg-white border border-gray-200 rounded-xl shadow-card transition-all duration-200;
+  }
+  .card-base:hover {
+    @apply border-navy-200 shadow-card-hover;
+  }
+
+  /* Focus ring utility */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-navy-500 focus:ring-offset-2;
+  }
+
+  /* Section label — consistent subheading */
+  .section-label {
+    @apply text-tiny text-navy-500 uppercase tracking-widest mb-3 font-medium;
+  }
+}
