@@ -18,7 +18,11 @@ function prefersReducedMotion(): boolean {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
-export default function AnimatedCounter({ target, suffix = '', duration = 2000 }: AnimatedCounterProps) {
+export default function AnimatedCounter({
+  target,
+  suffix = '',
+  duration = 2000,
+}: AnimatedCounterProps) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true });
   const [count, setCount] = useState(prefersReducedMotion() ? target : 0);
@@ -43,5 +47,10 @@ export default function AnimatedCounter({ target, suffix = '', duration = 2000 }
     requestAnimationFrame(animate);
   }, [inView, target, duration]);
 
-  return <span ref={ref}>{count}{suffix}</span>;
+  return (
+    <span ref={ref}>
+      {count}
+      {suffix}
+    </span>
+  );
 }

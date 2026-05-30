@@ -148,7 +148,9 @@ export default function ServicesSection() {
             className="inline-flex items-center gap-2 px-6 py-3 bg-navy-700 text-white font-semibold text-body rounded-xl hover:bg-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-500 focus:ring-offset-2 shadow-card hover:shadow-card-hover transition-all duration-200 cursor-pointer"
           >
             Diskusikan kebutuhan Anda dengan kami
-            <span aria-hidden="true" className="text-lg leading-none">→</span>
+            <span aria-hidden="true" className="text-lg leading-none">
+              →
+            </span>
           </a>
         </motion.div>
       </Container>

@@ -14,7 +14,10 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
 
     return (
       <div className="flex flex-col gap-1.5">
-        <label htmlFor={inputId} className={`text-small font-medium ${dark ? 'text-navy-100' : 'text-gray-700'}`}>
+        <label
+          htmlFor={inputId}
+          className={`text-small font-medium ${dark ? 'text-navy-100' : 'text-gray-700'}`}
+        >
           {label}
           {props.required && (
             <span className="text-error-500 ml-1" aria-hidden="true">

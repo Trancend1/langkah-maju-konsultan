@@ -24,7 +24,10 @@ export default function CTASection() {
           <p className="text-tiny text-amber-500 uppercase tracking-widest mb-3 font-semibold">
             Mulai Sekarang
           </p>
-          <h2 id="cta-heading" className="text-h1 md:text-[32px] md:leading-[40px] font-bold text-white mb-4">
+          <h2
+            id="cta-heading"
+            className="text-h1 md:text-[32px] md:leading-[40px] font-bold text-white mb-4"
+          >
             Siap membangun tim yang lebih solid?
           </h2>
           <p className="text-lead text-navy-100">

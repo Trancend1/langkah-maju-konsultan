@@ -66,11 +66,17 @@ export default function ConsultationForm({ variant = 'light' }: ConsultationForm
       <div
         role="alert"
         className={`rounded-xl p-6 md:p-7 text-center ${
-          isDark ? 'bg-navy-700 border border-navy-500' : 'bg-white border border-success-500 shadow-card'
+          isDark
+            ? 'bg-navy-700 border border-navy-500'
+            : 'bg-white border border-success-500 shadow-card'
         }`}
       >
-        <p className={`text-h3 mb-2 ${isDark ? 'text-white' : 'text-navy-900'}`}>Permintaan terkirim</p>
-        <p className={`text-body ${isDark ? 'text-navy-100' : 'text-gray-700'}`}>{formState.message}</p>
+        <p className={`text-h3 mb-2 ${isDark ? 'text-white' : 'text-navy-900'}`}>
+          Permintaan terkirim
+        </p>
+        <p className={`text-body ${isDark ? 'text-navy-100' : 'text-gray-700'}`}>
+          {formState.message}
+        </p>
         <button
           type="button"
           onClick={() => setFormState({ status: 'idle' })}

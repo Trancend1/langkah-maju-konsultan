@@ -60,7 +60,10 @@ export default function ContactSection() {
             viewport={viewportOnce}
           >
             <ul className="flex flex-col gap-4">
-              <motion.li variants={staggerItem} className="bg-gray-50 rounded-xl p-5 flex items-start gap-4">
+              <motion.li
+                variants={staggerItem}
+                className="bg-gray-50 rounded-xl p-5 flex items-start gap-4"
+              >
                 <div className="w-11 h-11 bg-navy-50 rounded-xl flex items-center justify-center shrink-0">
                   <MapPin className="w-5 h-5 text-navy-700" aria-hidden="true" />
                 </div>
@@ -70,7 +73,10 @@ export default function ContactSection() {
                 </div>
               </motion.li>
 
-              <motion.li variants={staggerItem} className="bg-gray-50 rounded-xl p-5 flex items-start gap-4">
+              <motion.li
+                variants={staggerItem}
+                className="bg-gray-50 rounded-xl p-5 flex items-start gap-4"
+              >
                 <div className="w-11 h-11 bg-navy-50 rounded-xl flex items-center justify-center shrink-0">
                   <Phone className="w-5 h-5 text-navy-700" aria-hidden="true" />
                 </div>
@@ -85,7 +91,10 @@ export default function ContactSection() {
                 </div>
               </motion.li>
 
-              <motion.li variants={staggerItem} className="bg-gray-50 rounded-xl p-5 flex items-start gap-4">
+              <motion.li
+                variants={staggerItem}
+                className="bg-gray-50 rounded-xl p-5 flex items-start gap-4"
+              >
                 <div className="w-11 h-11 bg-navy-50 rounded-xl flex items-center justify-center shrink-0">
                   <Mail className="w-5 h-5 text-navy-700" aria-hidden="true" />
                 </div>
@@ -100,7 +109,10 @@ export default function ContactSection() {
                 </div>
               </motion.li>
 
-              <motion.li variants={staggerItem} className="bg-gray-50 rounded-xl p-5 flex items-start gap-4">
+              <motion.li
+                variants={staggerItem}
+                className="bg-gray-50 rounded-xl p-5 flex items-start gap-4"
+              >
                 <div className="w-11 h-11 bg-navy-50 rounded-xl flex items-center justify-center shrink-0">
                   <Clock className="w-5 h-5 text-navy-700" aria-hidden="true" />
                 </div>

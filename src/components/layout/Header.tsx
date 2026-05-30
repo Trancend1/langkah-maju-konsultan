@@ -93,7 +93,10 @@ export default function Header() {
 
       {/* Mobile menu */}
       {isMenuOpen && (
-        <div id="mobile-menu" className="md:hidden bg-white border-t border-gray-100 shadow-card-lg">
+        <div
+          id="mobile-menu"
+          className="md:hidden bg-white border-t border-gray-100 shadow-card-lg"
+        >
           <Container>
             <nav className="flex flex-col py-4 gap-1" aria-label="Navigasi mobile">
               {NAV_LINKS.map((link) => (
